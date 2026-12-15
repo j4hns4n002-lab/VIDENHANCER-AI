@@ -1,4 +1,5 @@
 
+
 name: Build VIDENHANCER AI APK
 
 on:
@@ -34,11 +35,11 @@ jobs:
 
       - name: Build APK
         run: |
-          gradle -p extracted/VIDENHANCER_AI assembleDebug
+          gradle -p extracted/VIDENHANCER_AI_Android assembleDebug
 
       - name: Save APK
         uses: actions/upload-artifact@v4
         with:
           name: VIDENHANCER-AI-APK
-          path: extracted/VIDENHANCER_AI/app/build/outputs/apk/debug/app-debug.apk
+          path: extracted/VIDENHANCER_AI_Android/app/build/outputs/apk/debug/app-debug.apk
           
